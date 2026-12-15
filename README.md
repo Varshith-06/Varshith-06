@@ -15,6 +15,7 @@
 ╠═══════════════════════════════════════════════════════════════════════════════════╣
 ║                                                                                   ║
 ║  ENDPOINTS                                                                        ║
+║    web   ▸  varshith-06.github.io/portfolio                                       ║
 ║    mail  ▸  saivarshith2006@gmail.com                                             ║
 ║    li    ▸  /in/sai-varshith-paluru                                               ║
 ║    code  ▸  leetcode.com/u/Flare6                                                 ║
