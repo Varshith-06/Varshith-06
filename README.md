@@ -1,16 +1,20 @@
 ```text
 ╔═══════════════════════════════════════════════════════════════════════════════════╗
-║  agentos ▸ process monitor                           varshith-06 · iiitm gwalior  ║
+║  waybill ▸ process monitor                           varshith-06 · iiitm gwalior  ║
 ╠═══════════════════════════════════════════════════════════════════════════════════╣
 ║                                                                                   ║
 ║  PID   PROCESS          STATE     LOAD         NOTES                              ║
 ║  ───────────────────────────────────────────────────────────────────────────────  ║
-║  0001  agentos          RUNNING   ████████░░   agent kernel · sqlite · zero deps  ║
-║  0002  bluffhouse       RUNNING   ███████░░░   llms bluff, signal, betray         ║
-║  0003  glance           RUNNING   ██████░░░░   fashion retrieval · cpu-only       ║
-║  0004  2048onsteroids   RUNNING   █████░░░░░   tiles spawn where it hurts most    ║
-║  0005  websum           STOPPED   ███░░░░░░░   chrome ext · page tl;dr            ║
-║  0006  leetcode         DAEMON    ███████░░░   flare6 · never terminates          ║
+║  0001  waybill          RUNNING   █████████░   agent os · zero deps · 286 tests   ║
+║  0002  vanishingwindow  RUNNING   ████████░░   does rl hide reward hacking?       ║
+║  0003  matmul-gpu       RUNNING   ████████░░   opencl gemm · 5.2 tflops           ║
+║  0004  vinu             RUNNING   ███████░░░   telugu whisper · 32% wer           ║
+║  0005  terracast        RUNNING   ███████░░░   off-road go / no-go forecasting    ║
+║  0006  bluffhouse       RUNNING   ██████░░░░   llms bluff, signal, betray         ║
+║  0007  glance           SLEEPING  ████░░░░░░   fashion retrieval · cpu-only       ║
+║  0008  2048onsteroids   SLEEPING  ████░░░░░░   tiles spawn where it hurts most    ║
+║  0009  websum           STOPPED   ██░░░░░░░░   chrome ext · page tl;dr            ║
+║  0010  leetcode         DAEMON    ███████░░░   flare6 · never terminates          ║
 ║                                                                                   ║
 ╠═══════════════════════════════════════════════════════════════════════════════════╣
 ║                                                                                   ║
@@ -21,7 +25,7 @@
 ║    code  ▸  leetcode.com/u/Flare6                                                 ║
 ║                                                                                   ║
 ╠═══════════════════════════════════════════════════════════════════════════════════╣
-║  load 0.94 · 4 running · 1 stopped · 1 daemon                   uptime: 3rd year  ║
+║  load 0.96 · 6 running · 2 sleeping · 1 stopped · 1 daemon      uptime: 3rd year  ║
 ╚═══════════════════════════════════════════════════════════════════════════════════╝
 ```
 
